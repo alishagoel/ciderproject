@@ -9,11 +9,11 @@ document.addEventListener("DOMContentLoaded", function() {
                 </button>
                 <div class="dropdownContent">
                     <a href="psych/pyschedelic.html">Psychedelic Experience</a>
-                    <a href="redroom/red.html">The Red Room</a>
                     <a href="threads/redthreads.html">Threads</a>
-                    <a href="teddyworld/teddyworld.html">Teddy's World</a>
                     <a href="madwoman/madwoman.html">Madwoman's Diary</a>
                     <a href="letters/letters.html">Letters</a>
+                    <a href="teddyworld/teddyworld.html">Teddy's World</a>
+                    <a href="redroom/red.html">The Red Room</a>
                 </div> 
             </div>
         </div>  

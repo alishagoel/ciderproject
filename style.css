@@ -18,6 +18,8 @@ body{
 .side2letters{
 	padding: 2vh;
 	width: 40vw;
+	height: 100vh;
+	justify-content: center;
 }
 
 .side1letters{
@@ -27,12 +29,12 @@ body{
 
 .side3letters{
 	padding: 2vh;
-	width: 20vw;
+	width: 18.5vw;
 }
 
 .side3vletters{
 	padding: 2vh;
-	width: 23vw;
+	width: 21.5vw;
 }
 
 .side3v2letters{
@@ -42,12 +44,18 @@ body{
 
 .side3v3letters{
 	padding: 2vh;
-	width: 18vw;
+	width: 16vw;
 }
 
 .side3v4letters{
 	padding: 2vh;
 	width: 38vw;
+}
+
+
+.side3v5letters{
+	padding: 2vh;
+	width: 20.5vw;
 }
 
 #flexletters{
@@ -212,6 +220,12 @@ button:hover{
 .door{
 	height: 70vh;
 	padding-top: 7vmin;
+}
+
+.door2{
+	height: 70vh;
+	padding-top: 7vmin;
+	padding-left: 15vmin;
 }
 
 .footer{
