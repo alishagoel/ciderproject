@@ -18,7 +18,12 @@ body{
 .side2letters{
 	padding: 2vh;
 	width: 40vw;
-	height: 100vh;
+	justify-content: center;
+}
+
+.side2v2letters{
+	padding: 2vh;
+	width: 44.5vw;
 	justify-content: center;
 }
 
